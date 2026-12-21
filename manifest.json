@@ -1,0 +1,37 @@
+{
+ "id": "./index.html",
+ "name": "Jom Bercakap!",
+ "short_name": "Jom Bercakap",
+ "description": "Permainan kata Bahasa Melayu dan English untuk anak kecil, termasuk anak yang lambat bercakap. Percuma, tanpa iklan.",
+ "lang": "ms-MY",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#e3f2ff",
+ "theme_color": "#ffd9e4",
+ "categories": [
+  "education",
+  "kids"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
